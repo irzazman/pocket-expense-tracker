@@ -1,10 +1,19 @@
 # Pocket — personal expense tracker
 
-A dependency-free, responsive MYR expense dashboard, built with HTML, CSS and vanilla JavaScript. Includes income, spending (net of refunds), savings, category breakdown, month/account/type filters, add/edit/delete, and CSV export.
+A dependency-free, responsive MYR expense tracker built with HTML, CSS and vanilla JavaScript. The card-first mobile layout is inspired by the public [Belanje app tour](https://belanje.aizztech.com/); Pocket is an independent project with its own name, UI implementation and assets.
 
-## Usage
+## What's included
 
-Open the GitHub Pages URL. **Demo** is an isolated fictional ledger, while **My ledger** starts empty. Amounts are positive MYR values. Internal transfers (including card repayments or wallet top-ups) do not count as spending or income. Refunds reduce spending. Data is stored in the current browser's localStorage, not in this repository or on a server. It is not encrypted or synced across devices; export CSV to keep a copy. No banking credentials, analytics, external scripts, or financial APIs are used.
+- Home: period cash flow, selectable account cards, quick entry and recent activity.
+- Transactions: add, edit, delete, search, account/type filters, month selection and CSV export.
+- Accounts: cash flow by payment account (not a bank balance).
+- Analytics: spending by category, income, net savings and savings rate.
+- Goals & Budgets: manually tracked savings goals and monthly category limits.
+- More: light/dark appearance and full transaction CSV export.
+
+**Demo** uses fictional records and plans; **My ledger** is separate. Amounts are positive MYR values. Internal transfers are excluded from income/spending; refunds reduce spending. The v1 transaction storage key and records are unchanged. Plans are stored separately for each mode in the same local ledger.
+
+All data stays in browser localStorage; it is not encrypted, synchronized, or stored in the repository. CSV export covers transactions, not plans. No bank login, third-party scripts, tracking, backend, or bank synchronization. Account cards show recorded net income minus spending, not balances or reconciled transfers.
 
 ## Run locally
 
@@ -12,8 +21,4 @@ Open the GitHub Pages URL. **Demo** is an isolated fictional ledger, while **My 
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000 from the repository directory. GitHub Pages publishing source: `main` branch and `/ (root)`.
-
-## Scope
-
-Prototype only: manual entry and isolated demo data. No account balance reconciliation, user login, bank sync, backend, or automatic importing.
+Open http://localhost:8000 from the repository directory. GitHub Pages source: `main` branch, `/ (root)`.
