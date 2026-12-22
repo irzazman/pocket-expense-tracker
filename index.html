@@ -17,6 +17,16 @@ dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);b
 
 .import-dialog{width:min(1100px,calc(100% - 28px));max-width:1100px;padding:24px}.import-dialog .dialog-top{margin-bottom:6px}.import-intro{padding:12px 14px;border-radius:13px;background:var(--soft);font-size:12px;line-height:1.5;margin:13px 0;color:var(--muted)}.import-intro strong{color:var(--ink)}.import-controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:14px 0}.import-controls label,.import-paste label{font-size:12px;color:var(--muted);font-weight:700;display:flex;flex-direction:column;gap:5px}.import-controls .wide{grid-column:1/-1}.import-controls input[type=file]{border:1px dashed var(--line);padding:14px;white-space:normal}.import-paste summary{cursor:pointer;font-size:13px;font-weight:700;margin:10px 0}.import-paste textarea{width:100%;min-height:98px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:13px}.import-review{margin-top:16px}.import-review-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}.import-summary{font-size:13px;font-weight:700}.import-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.import-metrics span{font-size:12px;padding:7px 10px;background:var(--soft);border-radius:8px}.import-table-wrap{max-height:48vh;overflow:auto;border:1px solid var(--line);border-radius:13px}.import-table{width:100%;border-collapse:collapse;min-width:920px;font-size:12px}.import-table th{position:sticky;top:0;background:var(--soft);color:var(--muted);padding:8px;text-align:left;z-index:1;white-space:nowrap}.import-table td{padding:7px 5px;border-top:1px solid var(--line);vertical-align:top}.import-table td:first-child{width:38px;text-align:center}.import-table input,.import-table select{font-size:12px;padding:7px 6px;border-radius:8px}.import-table input[type=checkbox]{width:18px;height:18px;accent-color:var(--primary)}.import-table input[type=date]{min-width:115px}.import-table input[type=number]{min-width:86px}.import-table .desc{min-width:180px}.import-table select{min-width:100px}.imp-status{min-width:122px;max-width:175px;font-size:11px;line-height:1.35;color:var(--muted)}.imp-status.warn{color:var(--red)}.import-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}.import-foot .btn.primary:disabled{opacity:.45;cursor:not-allowed}.import-alert{font-size:13px;color:var(--red);margin:8px 0;white-space:pre-wrap}.import-results{font-size:12px;color:var(--muted);margin:7px 0;white-space:pre-wrap}.import-verify{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.4;margin-top:12px}.import-verify input{width:17px;height:17px;flex:none}.import-buttons{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.import-actions{display:flex;gap:7px;flex-wrap:wrap}.import-table tr.duplicate{background:rgba(222,161,53,.08)}
 @media(max-width:780px){.import-dialog{width:100%;max-width:650px;max-height:95dvh;padding:16px}.import-controls{grid-template-columns:1fr 1fr}.import-controls .wide{grid-column:1/-1}.import-table-wrap{max-height:48vh;overflow:auto}.import-table{min-width:850px}.import-foot .btn.primary{flex:1}.import-verify{font-size:11px}.import-actions .btn{font-size:11px;padding:8px}.import-dialog .import-buttons{gap:4px}.import-dialog .dialog-top h2{font-size:20px}}
+
+#view-accounts .section-head{flex-wrap:wrap}
+.account-item{display:grid;gap:6px;min-width:0}
+.account-item .btn{justify-self:end}
+.card-header b,.wallet-tabs button,.settings-row b,#account-confirm-text{overflow-wrap:anywhere}
+.card-header>div:last-child{min-width:0}
+#archived-panel{margin-top:22px}
+#archived-list .settings-row{flex-wrap:wrap;gap:8px}
+#archived-list .link-btn{margin-right:auto;text-align:left;overflow-wrap:anywhere}
+#account-form .formgrid{grid-template-columns:1fr}
 </style></head>
 <body><div class="shell">
 <aside class="rail"><div class="brand"><span class="mark">P.</span>Pocket</div><nav aria-label="Main navigation"><div class="rail-label">Personal finance</div><a href="#home" data-nav="home"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z'/></svg><span>Home</span></a><a href="#transactions" data-nav="transactions"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M4 6h16M4 12h16M4 18h16'/><path d='M7 3v6m10 0v6m-7 0v6'/></svg><span>Transactions</span></a><a href="#accounts" data-nav="accounts"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x='3' y='5' width='18' height='14' rx='3'/><path d='M3 9h18m-5 5h3'/></svg><span>Accounts</span></a><a href="#reports" data-nav="reports"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M4 20V10m8 10V4m8 16v-8'/></svg><span>Analytics</span></a><a href="#plan" data-nav="plan"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M5 21V4m0 1c5-5 9 4 15-1v11c-6 5-10-4-15 1'/></svg><span>Goals & Budgets</span></a><a href="#more" data-nav="more"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx='5' cy='12' r='1'/><circle cx='12' cy='12' r='1'/><circle cx='19' cy='12' r='1'/></svg><span>More</span></a></nav><div class="rail-footer"><b>Private, on this device</b>Your records stay in this browser. Export regularly to keep a copy.</div></aside>
@@ -32,13 +42,31 @@ dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);b
 <section class="panel"><div class="panel-head"><div><h2>Monthly overview</h2><p id="home-period"></p></div></div><div class="metrics"><div class="metric"><div class="metric-head"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M18 6 6 18M6 6v12h12'/></svg> Income</div><strong class="positive" id="income">RM0.00</strong></div><div class="metric"><div class="metric-head"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M6 18 18 6M6 6h12v12'/></svg> Net spending</div><strong class="negative" id="expense">RM0.00</strong></div></div><div class="insight"><div class="insight-detail"><small>Savings rate</small><div class="progress"><div id="ratebar"></div></div><small id="ratetext"></small></div><strong id="rate">—</strong></div><div class="mini"><span>Transactions</span><b id="count">0</b></div></section></div>
 <section class="panel"><div class="panel-head"><div><h2>Recent activity</h2><p id="recent-label">Latest transactions</p></div><button class="link-btn" data-go="transactions">See all ›</button></div><div id="recent"></div></section></div></section>
 <section class="view" id="view-transactions" hidden><div class="panel"><div class="panel-head"><div><h2>All transactions</h2><p id="rowcount">0 records</p></div><div class="import-buttons"><button class="btn primary small" data-import>Import statement</button><button class="btn light small" id="export"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4'/></svg> CSV</button></div></div><div class="filters"><input id="search" type="search" placeholder="Search transactions" aria-label="Search transactions"><select id="type-filter" aria-label="Transaction type"><option value="">All types</option><option>Expense</option><option>Income</option><option>Transfer</option><option>Refund</option></select><select id="account-filter" aria-label="Account"><option value="">All accounts</option></select></div><div id="rows"></div><div id="empty" class="empty" hidden>No transactions match. Add one to get started.</div></div></section>
-<section class="view" id="view-accounts" hidden><div class="section-head"><div><h2>Account activity</h2><small>Tap a card to view its transactions. These are period cash flows, not live bank balances.</small></div></div><div id="account-cards" class="accounts-grid"></div></section>
+<section class="view" id="view-accounts" hidden><div class="section-head"><div><h2>Account activity</h2><small>Tap a card to view its transactions. These are period cash flows, not live bank balances.</small></div><button class="btn primary" id="add-account">+ Add account</button></div><div id="account-cards" class="accounts-grid"></div>
+<p class="empty" id="no-accounts" hidden>Add or restore an account to start recording transactions.</p>
+<article class="panel" id="archived-panel" hidden><h2>Archived accounts</h2><div id="archived-list"></div></article></section>
 <section class="view" id="view-reports" hidden><div class="report-summary metrics"><div class="metric"><div class="metric-head">Income</div><strong class="positive" id="report-income"></strong></div><div class="metric"><div class="metric-head">Net spending</div><strong class="negative" id="report-spend"></strong></div></div><div class="report-grid"><article class="panel"><div class="panel-head"><div><h2>Spending breakdown</h2><p>Net spending by category · refunds deducted</p></div></div><div class="donut-wrap"><div class="donut" id="donut"><div class="donut-center"><small>Net spending</small><b id="donut-total"></b></div></div></div><div id="chart" class="chart"></div></article><article class="panel"><div class="panel-head"><div><h2>Cash flow</h2><p>Selected period</p></div></div><div class="metric"><div class="metric-head">Net savings</div><strong id="report-net"></strong></div><div class="mini"><span>Savings rate</span><b id="report-rate"></b></div><div class="mini"><span>Top spending category</span><b id="topcat">—</b></div><div class="mini"><span>Transfers (excluded from totals)</span><b id="transfers">0</b></div><div class="mini"><span>Transactions</span><b id="report-count">0</b></div><button class="btn light" id="report-export"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4'/></svg> Export period CSV</button></article></div></section>
 <section class="view" id="view-plan" hidden><div class="plan-grid"><article class="panel"><div class="panel-head"><div><h2>Monthly budgets</h2><p>Set recurring category limits.</p></div><button class="btn primary small" id="new-budget">+ Budget</button></div><p class="sub" id="budget-period"></p><div id="budget-list"></div></article><article class="panel"><div class="panel-head"><div><h2>Savings goals</h2><p>Track your progress manually.</p></div><button class="btn primary small" id="new-goal">+ Goal</button></div><div id="goal-list"></div></article></div></section>
-<section class="view" id="view-more" hidden><div class="stack"><article class="panel"><div class="panel-head"><h2>Tools & preferences</h2></div><div class="settings-row"><div><b>Accounts</b><small>Review activity by payment account.</small></div><button class="btn light small" data-go="accounts">Open ›</button></div><div class="settings-row"><div><b>Analytics</b><small>Category breakdown and cash flow.</small></div><button class="btn light small" data-go="reports">Open ›</button></div><div class="settings-row"><div><b>Appearance</b><small>Choose your preferred theme.</small></div><button id="theme-toggle" class="btn light small"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z'/></svg> Dark mode</button></div><div class="settings-row"><div><b>Import bank statement</b><small>Review transactions from PDF or CSV locally.</small></div><button class="btn light small" data-import>Import ›</button></div><div class="settings-row"><div><b>Export ledger</b><small>All transactions in selected ledger, every month.</small></div><button id="all-export" class="btn light small"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4'/></svg> CSV</button></div></article><article class="panel"><h2>Your data stays here</h2><p class="sub" style="margin-top:8px">Pocket stores your transactions, budgets and goals on this browser only. It does not connect to your bank or sync across devices. Local browser storage is not encrypted; keep your own backup and avoid shared devices.</p></article></div></section>
+<section class="view" id="view-more" hidden><div class="stack"><article class="panel"><div class="panel-head"><h2>Tools & preferences</h2></div><div class="settings-row"><div><b>Accounts</b><small>Add, archive or restore accounts.</small></div><button class="btn light small" data-go="accounts">Open ›</button></div><div class="settings-row"><div><b>Analytics</b><small>Category breakdown and cash flow.</small></div><button class="btn light small" data-go="reports">Open ›</button></div><div class="settings-row"><div><b>Appearance</b><small>Choose your preferred theme.</small></div><button id="theme-toggle" class="btn light small"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z'/></svg> Dark mode</button></div><div class="settings-row"><div><b>Import bank statement</b><small>Review transactions from PDF or CSV locally.</small></div><button class="btn light small" data-import>Import ›</button></div><div class="settings-row"><div><b>Export ledger</b><small>All transactions in selected ledger, every month.</small></div><button id="all-export" class="btn light small"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4'/></svg> CSV</button></div></article><article class="panel"><h2>Your data stays here</h2><p class="sub" style="margin-top:8px">Pocket stores your transactions, budgets and goals on this browser only. It does not connect to your bank or sync across devices. Local browser storage is not encrypted; keep your own backup and avoid shared devices.</p></article></div></section>
 <p class="foot">Pocket · MYR · Local-first personal finance</p></main></div>
 <nav class="bottom-nav" aria-label="Mobile navigation"><a href="#home" data-nav="home"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z'/></svg><span>Home</span></a><a href="#transactions" data-nav="transactions"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M4 6h16M4 12h16M4 18h16'/><path d='M7 3v6m10 0v6m-7 0v6'/></svg><span>Transactions</span></a><button id="mobile-add" aria-label="Quick add"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M12 5v14M5 12h14'/></svg></button><a href="#plan" data-nav="plan"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M5 21V4m0 1c5-5 9 4 15-1v11c-6 5-10-4-15 1'/></svg><span>Goals</span></a><a href="#more" data-nav="more"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx='5' cy='12' r='1'/><circle cx='12' cy='12' r='1'/><circle cx='19' cy='12' r='1'/></svg><span>More</span></a></nav>
 <dialog id="quick-dialog"><div class="dialog-top"><h2>Quick actions</h2><button class="close-dialog" id="close-quick" aria-label="Close">×</button></div><p class="sub">What would you like to record?</p><div class="quick-grid"><button class="shortcut expense" id="modal-expense" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M6 18 18 6M6 6h12v12'/></svg><span>Expense</span></button><button class="shortcut income" id="modal-income" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M18 6 6 18M6 6v12h12'/></svg><span>Income</span></button><button class="shortcut " id="modal-transfer" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M3 7h17l-4-4m4 4-4 4M21 17H4l4-4m-4 4 4 4'/></svg><span>Transfer</span></button><button class="shortcut " id="modal-refund" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d='M18 6 6 18M6 6v12h12'/></svg><span>Refund</span></button></div></dialog>
+<dialog id="account-dialog">
+<form id="account-form">
+<div class="dialog-top"><h2>Add account</h2></div>
+<p class="sub" id="account-ledger"></p>
+<div class="formgrid">
+<label>Account name<input id="account-name" required maxlength="40" placeholder="e.g. Travel fund" autocomplete="off"></label>
+<label>Account type<select id="account-kind"></select></label>
+<label>Card color (optional)<select id="account-color"><option value="">Match account type</option></select></label>
+</div>
+<p class="formerr" role="alert" id="account-error" hidden></p>
+<div class="dialog-actions"><button type="button" class="btn light" id="account-cancel">Cancel</button><button class="btn primary">Add account</button></div>
+</form></dialog>
+<dialog id="account-confirm" aria-labelledby="account-question">
+<h2 id="account-question"></h2><p id="account-confirm-text"></p>
+<div class="dialog-actions"><button class="btn light" id="keep-account" autofocus>Cancel</button><button class="btn primary" id="confirm-account"></button></div>
+</dialog>
 <dialog id="editor"><form id="tx-form"><div class="dialog-top"><h2 id="dialog-title">Add transaction</h2><button type="button" id="cancel" class="close-dialog" aria-label="Cancel">×</button></div><p id="dialog-hint" class="sub"></p><div class="formgrid"><label class="full amount-entry">Amount (RM)<input type="number" inputmode="decimal" id="amount" min="0.01" max="999999999.99" step="0.01" placeholder="0.00" required></label><label>Type<select id="type"><option>Expense</option><option>Income</option><option>Transfer</option><option>Refund</option></select></label><label>Account<select id="account"></select></label><label class="full">Category<select id="category"></select></label><label class="full">Description<input id="description" maxlength="100" placeholder="e.g. groceries" required></label><label class="full">Date<input type="date" id="date" required></label></div><p id="formerr" class="formerr" role="alert" hidden></p><div class="dialog-actions"><button type="button" id="cancel-bottom" class="btn light">Cancel</button><button type="submit" class="btn primary">Save transaction</button></div></form></dialog>
 <dialog id="remove-dialog"><form method="dialog"><h2>Delete transaction?</h2><p id="delete-text" class="sub"></p><div class="dialog-actions"><button class="btn light" value="cancel">Cancel</button><button class="btn danger" value="delete">Delete</button></div></form></dialog>
 <dialog id="plan-editor"><form id="plan-form"><div class="dialog-top"><h2 id="plan-title"></h2><button type="button" id="plan-cancel" class="close-dialog" aria-label="Cancel">×</button></div><div class="formgrid"><label id="plan-cat-label" class="full">Category<select id="plan-cat"></select></label><label id="plan-name-label" class="full">Goal name<input id="plan-name" maxlength="80"></label><label class="full" id="plan-amount-label"><span id="plan-amount-text">Target (RM)</span><input type="number" inputmode="decimal" id="plan-amount" min=".01" max="999999999.99" step=".01" required></label><label id="plan-saved-label" class="full">Saved so far (RM)<input type="number" inputmode="decimal" min="0" max="999999999.99" step=".01" id="plan-saved"></label></div><p id="plan-err" class="formerr" role="alert" hidden></p><div class="dialog-actions"><button type="submit" class="btn primary">Save</button></div></form></dialog>
@@ -55,31 +83,49 @@ dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);b
 <section id="import-review" class="import-review" hidden><div class="import-review-head"><div><h2>Review extracted transactions</h2><p class="sub">Check every date, amount, direction and category. Transfers between your own accounts should be marked Transfer.</p></div><div class="import-buttons"><button class="btn light small" id="import-select">Select ready rows</button><button class="btn light small" id="import-clear">Deselect all</button><button class="btn light small" id="import-add-row">+ Row</button></div></div>
 <div class="import-metrics" id="import-summary" aria-live="polite"></div><div class="import-table-wrap"><table class="import-table"><thead><tr><th>Keep</th><th>Date</th><th>Description</th><th>Amount (RM)</th><th>Type</th><th>Category</th><th>Account</th><th>Review</th></tr></thead><tbody id="import-rows"></tbody></table></div>
 <label class="import-verify"><input id="import-confirm" type="checkbox"> I have compared the selected transactions with my original statement, including any duplicates or rows needing correction.</label><div class="import-foot"><span class="sub">Only selected, valid transactions are saved to this ledger.</span><button class="btn primary" id="import-save" disabled>Import selected transactions</button></div></section></dialog>
-<script src="./statement-import.js"></script>
+<script src="./statement-import.js?v=accounts"></script>
 <script>
 "use strict";
 const TYPES=["Expense","Income","Transfer","Refund"];
-const ACCOUNTS=["CIMB","Maybank","Cash","Credit Card","E-Wallet","Other"];
+
+const defaults=()=>[
+  {"name":"CIMB","kind":"Bank account","color":"Ruby","archived":false},
+  {"name":"Maybank","kind":"Bank account","color":"Gold","archived":false},
+  {"name":"Cash","kind":"Cash","color":"Forest","archived":false},
+  {"name":"Credit Card","kind":"Credit card","color":"Slate","archived":false},
+  {"name":"E-Wallet","kind":"Digital wallet","color":"Ocean","archived":false},
+  {"name":"Other","kind":"Other account","color":"Plum","archived":false}
+];
+const ACCOUNTS=defaults().map(a=>a.name);
 const CATEGORIES=["Food & Drink","Groceries","Transport","Housing","Bills & Utilities","Shopping","Subscriptions","Health","Entertainment","Travel","Education","Family & Gifts","Salary","Interest","Internal Transfer","Other"];
 const COLORS=["#cb3048","#e6a23a","#456995","#886bb5","#388d7c","#e88465","#6485c1","#9d9da9"];
 const KEY="pocket-expense-tracker-v1";
 const money=n=>new Intl.NumberFormat("en-MY",{style:"currency",currency:"MYR",currencyDisplay:"narrowSymbol"}).format(n/100);
 function dateLocal(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
 function totals(list){const cats=new Map();let income=0,spend=0,transfers=0;for(const r of list){if(r.type==="Income")income+=r.cents;else if(r.type==="Transfer")transfers++;else{const amount=r.type==="Refund"?-r.cents:r.cents;spend+=amount;cats.set(r.category,(cats.get(r.category)||0)+amount)}}return {income,spend,net:income-spend,transfers,count:list.length,cats:[...cats].sort((a,b)=>b[1]-a[1]),rate:income>0?(income-spend)/income*100:null}}
-function valid(r){if(!r||typeof r.id!=="string"||typeof r.description!=="string"||!r.description.trim()||r.description.length>100||typeof r.date!=="string"||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(r.date)||!Number.isSafeInteger(r.cents)||r.cents<=0||r.cents>99999999999||!TYPES.includes(r.type)||!ACCOUNTS.includes(r.account)||!CATEGORIES.includes(r.category))return false;const d=new Date(r.date+"T00:00:00Z");return !Number.isNaN(d.valueOf())&&d.toISOString().slice(0,10)===r.date}
+function valid(r){return validRecord(r,ACCOUNTS)}
+function validRecord(r,names){if(!r||typeof r.id!=="string"||typeof r.description!=="string"||!r.description.trim()||r.description.length>100||typeof r.date!=="string"||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(r.date)||!Number.isSafeInteger(r.cents)||r.cents<=0||r.cents>99999999999||!TYPES.includes(r.type)||!names.includes(r.account)||!CATEGORIES.includes(r.category))return false;const d=new Date(r.date+"T00:00:00Z");return !Number.isNaN(d.valueOf())&&d.toISOString().slice(0,10)===r.date}
 function csvCell(v){let s=String(v);if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
 function toCSV(list){return [["Description","Date","Amount (MYR)","Type","Category","Account"],...list.map(r=>[r.description,r.date,(r.cents/100).toFixed(2),r.type,r.category,r.account])].map(row=>row.map(csvCell).join(",")).join("\r\n")}
 function seed(){const d=new Date(),m=dateLocal(d).slice(0,7),day=d.getDate();return [
 ["Demo salary",1,320000,"Income","Salary","Maybank"],["Demo rent",2,85000,"Expense","Housing","Maybank"],["Demo groceries",3,13240,"Expense","Groceries","CIMB"],["Demo lunch",4,1750,"Expense","Food & Drink","Cash"],["Demo petrol",5,6500,"Expense","Transport","CIMB"],["Demo streaming",6,2990,"Expense","Subscriptions","Credit Card"],["Demo internet",7,8900,"Expense","Bills & Utilities","Maybank"],["Demo clothes",8,14000,"Expense","Shopping","Credit Card"],["Demo refund",9,2000,"Refund","Shopping","Credit Card"],["Demo savings transfer",10,50000,"Transfer","Internal Transfer","Maybank"],["Demo cafe",11,2350,"Expense","Food & Drink","E-Wallet"],["Demo groceries",12,12160,"Expense","Groceries","Maybank"]].map(([description,i,cents,type,category,account],j)=>({id:"demo-"+j,description,date:m+"-"+String(Math.min(i,day)).padStart(2,"0"),cents,type,category,account}))}
 if(typeof module!=="undefined"&&module.exports){module.exports={totals,valid,seed,toCSV,dateLocal};}else{
 const ICONS={"home":"<path d='M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z'/>","transactions":"<path d='M4 6h16M4 12h16M4 18h16'/><path d='M7 3v6m10 0v6m-7 0v6'/>","plus":"<path d='M12 5v14M5 12h14'/>","plan":"<path d='M5 21V4m0 1c5-5 9 4 15-1v11c-6 5-10-4-15 1'/>","more":"<circle cx='5' cy='12' r='1'/><circle cx='12' cy='12' r='1'/><circle cx='19' cy='12' r='1'/>","user":"<circle cx='12' cy='8' r='4'/><path d='M4 21c0-5 3-8 8-8s8 3 8 8'/>","calendar":"<rect x='3' y='5' width='18' height='16' rx='3'/><path d='M7 3v4m10-4v4M3 10h18'/>","arrow":"<path d='M5 12h14m-6-6 6 6-6 6'/>","out":"<path d='M6 18 18 6M6 6h12v12'/>","in":"<path d='M18 6 6 18M6 6v12h12'/>","transfer":"<path d='M3 7h17l-4-4m4 4-4 4M21 17H4l4-4m-4 4 4 4'/>","chart":"<path d='M4 20V10m8 10V4m8 16v-8'/>","bank":"<path d='M3 9 12 3l9 6H3zm2 2v7m5-7v7m4-7v7m5-7v7M3 21h18'/>","card":"<rect x='3' y='5' width='18' height='14' rx='3'/><path d='M3 10h18M7 15h4'/>","wallet":"<rect x='3' y='5' width='18' height='14' rx='3'/><path d='M3 9h18m-5 5h3'/>","edit":"<path d='m4 20 4-1L20 7l-3-3L5 16zM14 7l3 3'/>","trash":"<path d='M4 6h16m-14 0 1 15h10l1-15M9 6V3h6v3M10 10v7m4-7v7'/>","download":"<path d='M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4'/>","moon":"<path d='M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z'/>","close":"<path d='m6 6 12 12M18 6 6 18'/>"};
-const ACCOUNT_STYLE={
-"CIMB":["linear-gradient(128deg,#dc3447,#a61129 62%,#67091c)","Bank account","bank"],
-"Maybank":["linear-gradient(130deg,#f0be48,#c78b10 65%,#a25f05)","Bank account","bank"],
-"Cash":["linear-gradient(135deg,#43866a,#275d48 65%,#17412f)","Cash","wallet"],
-"Credit Card":["linear-gradient(135deg,#55565d,#25262c 65%,#131316)","Credit card","card"],
-"E-Wallet":["linear-gradient(135deg,#6386c6,#365c9e 65%,#254474)","Digital wallet","wallet"],
-"Other":["linear-gradient(135deg,#9a84b9,#655391 65%,#443563)","Other account","wallet"]};
+const gradients={
+  "Ruby": "linear-gradient(128deg,#dc3447,#a61129 62%,#67091c)",
+  "Gold": "linear-gradient(130deg,#f0be48,#c78b10 65%,#a25f05)",
+  "Forest": "linear-gradient(135deg,#43866a,#275d48 65%,#17412f)",
+  "Slate": "linear-gradient(135deg,#55565d,#25262c 65%,#131316)",
+  "Ocean": "linear-gradient(135deg,#6386c6,#365c9e 65%,#254474)",
+  "Plum": "linear-gradient(135deg,#9a84b9,#655391 65%,#443563)"
+};
+const accountIcons={
+  "Bank account": "bank",
+  "Cash": "wallet",
+  "Credit card": "card",
+  "Digital wallet": "wallet",
+  "Other account": "wallet"
+};
 const $=id=>document.getElementById(id);
 function mk(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
 function icon(n){const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","icon");s.setAttribute("viewBox","0 0 24 24");s.setAttribute("aria-hidden","true");s.innerHTML=ICONS[n]||ICONS.more;return s}
@@ -89,13 +135,33 @@ const idNew=()=>typeof crypto.randomUUID==="function"?crypto.randomUUID():Date.n
 const validCents=(v,zero=false)=>Number.isSafeInteger(v)&&v>=(zero?0:1)&&v<=99999999999;
 const freshPlan=()=>({demo:{budgets:[{category:"Groceries",cents:40000},{category:"Food & Drink",cents:25000},{category:"Transport",cents:20000}],goals:[{id:"demo-goal",name:"Emergency fund",target:1000000,saved:320000}]},real:{budgets:[],goals:[]}});
 function validPlan(p){return p&&["demo","real"].every(m=>p[m]&&Array.isArray(p[m].budgets)&&Array.isArray(p[m].goals)&&p[m].budgets.every(b=>b&&CATEGORIES.includes(b.category)&&validCents(b.cents))&&p[m].goals.every(g=>g&&typeof g.id==="string"&&typeof g.name==="string"&&g.name.trim()&&g.name.length<=80&&validCents(g.target)&&validCents(g.saved,true)))}
-let state={mode:"demo",demo:seed(),real:[],plan:freshPlan()},period=dateLocal().slice(0,7),walletAccount="CIMB",editId=null,deleteId=null,planEdit=null,planDelete=null;
+const palette=Object.keys(gradients);
+const kinds=Object.keys(accountIcons);
+
+const freshAccounts=()=>({demo:defaults(),real:defaults()});
+const nameKey=name=>name.normalize("NFKC").toLowerCase();
+function validLedger(rows,accounts){
+  if(!Array.isArray(rows)||!Array.isArray(accounts))return false;
+  const keys=new Set();
+  for(const a of accounts){
+    if(!a||typeof a.name!=="string"||!a.name||a.name.trim()!==a.name||a.name.length>40||
+       !kinds.includes(a.kind)||!palette.includes(a.color)||typeof a.archived!=="boolean"||
+       keys.has(nameKey(a.name)))return false;
+    keys.add(nameKey(a.name));
+  }
+  const names=accounts.map(a=>a.name);
+  return rows.every(r=>validRecord(r,names));
+}
+const accounts=()=>state.accounts[state.mode];
+const activeNames=()=>accounts().filter(a=>!a.archived).map(a=>a.name);
+function accountStyle(a){return [gradients[a.color],a.kind,accountIcons[a.kind]]}
+let state={accounts:freshAccounts(),mode:"demo",demo:seed(),real:[],plan:freshPlan()},period=dateLocal().slice(0,7),walletAccount="CIMB",editId=null,deleteId=null,planEdit=null,planDelete=null;
 function warn(message){$("notice").hidden=false;$("notice").textContent=message}
-try{const raw=localStorage.getItem(KEY);if(raw){const saved=JSON.parse(raw);if(!saved||!["demo","real"].includes(saved.mode)||!Array.isArray(saved.demo)||!Array.isArray(saved.real)||![...saved.demo,...saved.real].every(valid))throw new Error("Invalid saved data");state=saved;if(!state.plan)state.plan=freshPlan();else if(!validPlan(state.plan)){warn("Your saved plans could not be read. Changes won't overwrite your saved data.");state.storageBlocked=true;state.plan=freshPlan()}}}catch(e){warn("Saved data could not be read. Changes won't overwrite it; export transactions before closing.");state.storageBlocked=true}
+try{const raw=localStorage.getItem(KEY);if(raw){const saved=JSON.parse(raw);if(saved.accounts===undefined)saved.accounts=freshAccounts();if(!saved||!["demo","real"].includes(saved.mode)||!["demo","real"].every(mode=>validLedger(saved[mode],saved.accounts?.[mode])))throw new Error("Invalid saved data");state=saved;if(!state.plan)state.plan=freshPlan();else if(!validPlan(state.plan)){warn("Your saved plans could not be read. Changes won't overwrite your saved data.");state.storageBlocked=true;state.plan=freshPlan()}}}catch(e){warn("Saved data could not be read. Changes won't overwrite it; export transactions before closing.");state.storageBlocked=true}
 function commit(){if(state.storageBlocked)return false;try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{warn("Your browser couldn't save these changes. Export a CSV before closing.");return false}}
 function list(){return state[state.mode]}
 function plan(){return state.plan[state.mode]}
-fillOptions($("account"),ACCOUNTS);fillOptions($("category"),CATEGORIES);fillOptions($("account-filter"),ACCOUNTS);fillOptions($("plan-cat"),CATEGORIES.filter(c=>!["Salary","Interest","Internal Transfer"].includes(c)));
+fillOptions($("category"),CATEGORIES);fillOptions($("plan-cat"),CATEGORIES.filter(c=>!["Salary","Interest","Internal Transfer"].includes(c)));
 function monthLabel(m){return new Intl.DateTimeFormat("en-MY",{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(m+"-01T00:00:00Z"))}
 function periods(){const months=[...new Set([dateLocal().slice(0,7),...list().map(r=>r.date.slice(0,7)),...(period!=="all"?[period]:[])])].sort().reverse();$("period").replaceChildren();for(const m of [...months,"all"]){let o=mk("option",m==="all"?"All time":monthLabel(m));o.value=m;$("period").append(o)}$("period").value=period}
 function periodRows(){return list().filter(r=>period==="all"||r.date.startsWith(period))}
@@ -105,9 +171,108 @@ function showView(id,scroll=true){if(!["home","transactions","accounts","reports
 function go(id){if(location.hash==="#"+id)showView(id);else location.hash=id}
 window.addEventListener("hashchange",()=>showView(location.hash.slice(1)));
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
-function renderWallet(){const [bg,kind,ico]=ACCOUNT_STYLE[walletAccount];const card=$("wallet-card"),t=totals(periodRows().filter(r=>r.account===walletAccount));card.style.background=bg;$("wallet-name").textContent=walletAccount;$("wallet-kind").textContent=kind;card.querySelector(".bank-icon").replaceChildren(icon(ico));$("wallet-net").textContent=money(t.net);$("wallet-income").textContent=money(t.income);$("wallet-spend").textContent=money(t.spend);
-const tabs=$("wallet-tabs");tabs.replaceChildren();for(const account of ACCOUNTS){const btn=mk("button",account);btn.type="button";btn.setAttribute("aria-pressed",account===walletAccount);btn.onclick=()=>{walletAccount=account;renderWallet();tabs.querySelector('[aria-pressed="true"]').focus();};tabs.append(btn)}}
-function renderAccounts(){const box=$("account-cards");box.replaceChildren();for(const account of ACCOUNTS){const [bg,kind,ico]=ACCOUNT_STYLE[account],t=totals(periodRows().filter(r=>r.account===account)),c=mk("button",undefined,"account-card"),head=mk("div",undefined,"card-header"),mark=mk("div",undefined,"bank-icon"),desc=mk("div"),val=mk("div"),flow=mk("div",undefined,"card-totals");c.style.background=bg;mark.append(icon(ico));desc.append(mk("b",account),mk("small",kind));head.append(mark,desc);val.append(mk("small","Net flow"),mk("strong",money(t.net)));for(const [a,b] of [["Income",t.income],["Spent",t.spend]]){const x=mk("div");x.append(mk("small",a),mk("b",money(b)));flow.append(x)}c.append(head,val,flow);c.setAttribute("aria-label","View "+account+" transactions");c.onclick=()=>{$("search").value="";$("type-filter").value="";$("account-filter").value=account;renderTable();go("transactions")};box.append(c)}}
+function renderWallet(){
+  const names=activeNames();
+  if(!names.includes(walletAccount))walletAccount=names[0]||"";
+  $("wallet-card").hidden=!walletAccount;
+  if(!walletAccount){
+    $("wallet-tabs").replaceChildren(mk("small","Add or restore an account in Accounts."));
+    return;
+  }
+  const [bg,kind,ico]=accountStyle(accounts().find(a=>a.name===walletAccount));const card=$("wallet-card"),t=totals(periodRows().filter(r=>r.account===walletAccount));card.style.background=bg;$("wallet-name").textContent=walletAccount;$("wallet-kind").textContent=kind;card.querySelector(".bank-icon").replaceChildren(icon(ico));$("wallet-net").textContent=money(t.net);$("wallet-income").textContent=money(t.income);$("wallet-spend").textContent=money(t.spend);
+const tabs=$("wallet-tabs");tabs.replaceChildren();for(const account of names){const btn=mk("button",account);btn.type="button";btn.setAttribute("aria-pressed",account===walletAccount);btn.onclick=()=>{walletAccount=account;renderWallet();tabs.querySelector('[aria-pressed="true"]').focus();};tabs.append(btn)}}
+function historyFor(name,archived=false){
+  if(archived){period="all";render()}
+  $("search").value="";
+  $("type-filter").value="";
+  $("account-filter").value=name;
+  renderTable();
+  go("transactions");
+}
+function accountOptions(select,current,includeArchived=false){
+  select.replaceChildren();
+  if(includeArchived)select.add(new Option("All accounts",""));
+  for(const a of accounts()){
+    if(!a.archived||includeArchived||a.name===current)
+      select.add(new Option(a.name+(a.archived?" (archived)":""),a.name));
+  }
+  select.value=Array.from(select.options).some(o=>o.value===current)?current:"";
+}
+function renderAccounts(){
+  accountOptions($("account-filter"),$("account-filter").value,true);
+  const box=$("account-cards"),archived=$("archived-list");
+  box.replaceChildren();
+  archived.replaceChildren();
+  for(const a of accounts()){
+    const account=a.name;
+    const used=list().some(r=>r.account===account);
+    const action=mk("button",used?"Archive":"Remove","btn light small");
+    action.setAttribute("aria-label",action.textContent+" "+account);
+    action.onclick=()=>confirmAccount(a,used);
+    if(a.archived){
+      const row=mk("div",undefined,"settings-row");
+      const history=mk("button",account,"link-btn"),restore=mk("button","Restore","btn light small");
+      history.onclick=()=>historyFor(account,true);
+      restore.onclick=()=>saveAccounts(accounts().map(x=>x===a?{...x,archived:false}:x),account);
+      row.append(history,restore);
+      if(!used)row.append(action);
+      archived.append(row);
+      continue;
+    }
+    const [bg,kind,ico]=accountStyle(a),t=totals(periodRows().filter(r=>r.account===account)),c=mk("button",undefined,"account-card"),head=mk("div",undefined,"card-header"),mark=mk("div",undefined,"bank-icon"),desc=mk("div"),val=mk("div"),flow=mk("div",undefined,"card-totals");c.style.background=bg;mark.append(icon(ico));desc.append(mk("b",account),mk("small",kind));head.append(mark,desc);val.append(mk("small","Net flow"),mk("strong",money(t.net)));for(const [a,b] of [["Income",t.income],["Spent",t.spend]]){const x=mk("div");x.append(mk("small",a),mk("b",money(b)));flow.append(x)}c.append(head,val,flow);c.setAttribute("aria-label","View "+account+" transactions");c.onclick=()=>historyFor(account);
+    const item=mk("div",undefined,"account-item");
+    item.append(c,action);
+    box.append(item);
+  }
+  $("no-accounts").hidden=!!box.childElementCount;
+  $("archived-panel").hidden=!archived.childElementCount;
+}
+function saveAccounts(next,selected){
+  const previous=accounts();
+  state.accounts[state.mode]=next;
+  if(!commit()){state.accounts[state.mode]=previous;return false}
+  if(selected)walletAccount=selected;
+  render();
+  return true;
+}
+function confirmAccount(a,used){
+  const dialog=$("account-confirm"),verb=used?"Archive":"Remove";
+  $("account-question").textContent=verb+" account?";
+  $("account-confirm-text").textContent=a.name+(used?
+    " will be hidden from new transactions and imports. You can still view its history and restore it anytime.":
+    " has no transactions. This will permanently remove it from this ledger.");
+  $("confirm-account").textContent=verb;
+  $("confirm-account").onclick=()=>{
+    saveAccounts(used?accounts().map(x=>x===a?{...x,archived:true}:x):accounts().filter(x=>x!==a));
+    dialog.close();
+  };
+  dialog.showModal();
+}
+$("keep-account").onclick=()=>$("account-confirm").close();
+fillOptions($("account-kind"),kinds);
+fillOptions($("account-color"),palette);
+$("account-cancel").onclick=()=>$("account-dialog").close();
+$("add-account").onclick=()=>{
+  $("account-form").reset();
+  $("account-error").hidden=true;
+  $("account-ledger").textContent=state.mode==="demo"?"Demo ledger · fictional accounts only":"My ledger · saved on this device";
+  $("account-dialog").showModal();
+  $("account-name").focus();
+};
+$("account-form").onsubmit=e=>{
+  e.preventDefault();
+  const name=$("account-name").value.trim().replace(/\s+/g," "),kind=$("account-kind").value;
+  const error=$("account-error");
+  if(!name||accounts().some(a=>nameKey(a.name)===nameKey(name))){
+    error.textContent=name?"That name is already in use. Check archived accounts too.":"Enter an account name.";
+    error.hidden=false;
+    $("account-name").focus();
+    return;
+  }
+  const color=$("account-color").value||defaults().find(a=>a.kind===kind).color;
+  if(saveAccounts([...accounts(),{name,kind,color,archived:false}],name))$("account-dialog").close();
+  else{error.textContent="Could not save this account on this device.";error.hidden=false}
+};
 function txRow(r,compact=false){const row=mk("div",undefined,"tx-row"),category=mk("div",ESC[r.category]||"•","category-icon"),main=mk("div",undefined,"tx-main"),value=mk("div",undefined,"tx-value"),sign=r.type==="Expense"?"−":r.type==="Income"||r.type==="Refund"?"+":"";
 main.append(mk("b",r.description),mk("small",r.category+" · "+r.account+(compact?" · "+r.date:"")));value.append(mk("b",sign+money(r.cents),r.type==="Expense"?"negative":r.type==="Transfer"?"":"positive"),mk("small",r.type));row.append(category,main,value);const edit=mk("button");edit.append(icon("edit"));edit.setAttribute("aria-label","Edit "+r.description);edit.onclick=()=>openEditor(r);row.append(edit);if(!compact){const del=mk("button");del.append(icon("trash"));del.setAttribute("aria-label","Delete "+r.description);del.onclick=()=>{deleteId=r.id;$("delete-text").textContent="Delete ‘"+r.description+"’ from this ledger?";$("remove-dialog").showModal()};row.append(del)}return row}
 function renderTable(){const rows=shown(),r=$("rows");r.replaceChildren();$("rowcount").textContent=rows.length+" of "+periodRows().length+" records";$("empty").hidden=rows.length>0;let previous=null;for(const item of rows){if(item.date!==previous){r.append(mk("div",item.date,"date-group"));previous=item.date}r.append(txRow(item))}}
@@ -125,9 +290,9 @@ function switchMode(mode){state.mode=mode;period=dateLocal().slice(0,7);walletAc
 $("demo-mode").onclick=()=>switchMode("demo");$("real-mode").onclick=()=>switchMode("real");$("period").onchange=e=>{period=e.target.value;render()};for(const id of ["search","type-filter","account-filter"])$(id).addEventListener(id==="search"?"input":"change",renderTable);
 function suggestedCategory(t){return t==="Income"?"Salary":t==="Transfer"?"Internal Transfer":t==="Refund"?"Other":"Food & Drink"}
 $("type").onchange=e=>{$("category").value=suggestedCategory(e.target.value)};
-function openEditor(r,type="Expense"){if($("quick-dialog").open)$("quick-dialog").close();editId=r?.id??null;$("dialog-title").textContent=r?"Edit transaction":"Add "+type.toLowerCase();$("dialog-hint").textContent=state.mode==="demo"?"Editing fictional demo data.":"Stored locally in your personal ledger.";$("description").value=r?.description??"";$("date").value=r?.date??dateLocal();$("amount").value=r?(r.cents/100).toFixed(2):"";$("type").value=r?.type??type;$("account").value=r?.account??walletAccount;$("category").value=r?.category??suggestedCategory(type);$("formerr").hidden=true;$("editor").showModal();$("amount").focus()}
+function openEditor(r,type="Expense"){if($("quick-dialog").open)$("quick-dialog").close();if(!r&&!walletAccount){go("accounts");$("add-account").click();return}editId=r?.id??null;$("dialog-title").textContent=r?"Edit transaction":"Add "+type.toLowerCase();$("dialog-hint").textContent=state.mode==="demo"?"Editing fictional demo data.":"Stored locally in your personal ledger.";$("description").value=r?.description??"";$("date").value=r?.date??dateLocal();$("amount").value=r?(r.cents/100).toFixed(2):"";$("type").value=r?.type??type;accountOptions($("account"),r?.account??walletAccount);$("category").value=r?.category??suggestedCategory(type);$("formerr").hidden=true;$("editor").showModal();$("amount").focus()}
 for(const id of ["add","mobile-add"])$(id).onclick=()=>$("quick-dialog").showModal();$("close-quick").onclick=()=>$("quick-dialog").close();for(const t of TYPES){const lower=t.toLowerCase();if($("quick-"+lower))$("quick-"+lower).onclick=()=>openEditor(null,t);$("modal-"+lower).onclick=()=>openEditor(null,t)}$("quick-reports").onclick=()=>go("reports");$("cancel").onclick=$("cancel-bottom").onclick=()=>$("editor").close();
-$("tx-form").onsubmit=e=>{e.preventDefault();const r={id:editId??idNew(),description:$("description").value.trim(),date:$("date").value,cents:Math.round(Number($("amount").value)*100),type:$("type").value,account:$("account").value,category:$("category").value};if(!valid(r)){$("formerr").textContent="Check the date, description and positive amount.";$("formerr").hidden=false;return}if(editId){state[state.mode]=list().map(x=>x.id===editId?r:x)}else list().push(r);period=period==="all"?"all":r.date.slice(0,7);commit();$("editor").close();render()};
+$("tx-form").onsubmit=e=>{e.preventDefault();const r={id:editId??idNew(),description:$("description").value.trim(),date:$("date").value,cents:Math.round(Number($("amount").value)*100),type:$("type").value,account:$("account").value,category:$("category").value};if(!validRecord(r,activeNames().concat(list().find(x=>x.id===editId)?.account??[]))){$("formerr").textContent="Check the date, description and positive amount.";$("formerr").hidden=false;return}if(editId){state[state.mode]=list().map(x=>x.id===editId?r:x)}else list().push(r);period=period==="all"?"all":r.date.slice(0,7);commit();$("editor").close();render()};
 $("remove-dialog").addEventListener("close",()=>{if($("remove-dialog").returnValue==="delete"&&deleteId){state[state.mode]=list().filter(r=>r.id!==deleteId);commit();render()}deleteId=null;$("remove-dialog").returnValue=""});
 function exportRows(rows,suffix){const blob=new Blob(["\uFEFF"+toCSV(rows)],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=mk("a");a.href=url;a.download="pocket-"+state.mode+"-"+suffix+".csv";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 $("export").onclick=()=>exportRows(shown(),period);$("report-export").onclick=()=>exportRows(sortRows(periodRows()),period);$("all-export").onclick=()=>exportRows(sortRows(list()),"all");
@@ -144,11 +309,11 @@ const ip=$("statement-import");
 let importRows=[],importMode=null,importBusy=false,importRun=0;
 function importError(msg){$("import-error").textContent=msg||"";$("import-error").hidden=!msg}
 function importInfo(msg){$("import-info").textContent=msg||""}
-function importOpts(){return {account:$("import-account").value,year:$("import-year").value,positive:$("import-positive").value,balance:$("import-balance").checked,allowedAccounts:ACCOUNTS,allowedCategories:CATEGORIES}}
-fillOptions($("import-account"),ACCOUNTS);
+function importOpts(){return {account:$("import-account").value,year:$("import-year").value,positive:$("import-positive").value,balance:$("import-balance").checked,allowedAccounts:activeNames(),archivedAccounts:accounts().filter(a=>a.archived).map(a=>a.name),allowedCategories:CATEGORIES}}
+
 function lockImportInputs(locked){for(const id of ["import-account","import-year","import-positive","import-file","import-password","import-paste","import-balance"])$(id).disabled=locked}
 function resetImportPreview(){importRows=[];$("import-rows").replaceChildren();$("import-review").hidden=true;$("import-confirm").checked=false;$("import-save").disabled=true}
-function openImport(){importRun++;importMode=state.mode;importBusy=false;lockImportInputs(false);resetImportPreview();$("import-ledger").textContent=state.mode==="demo"?"Demo ledger: keep examples fictional":"My ledger";$("import-account").value=walletAccount;$("import-year").value=new Date().getFullYear();$("import-positive").value="";$("import-file").value="";$("import-password").value="";$("import-password-label").hidden=true;$("import-paste").value="";$("import-balance").checked=true;$("import-read").disabled=false;$("import-sample").disabled=false;importError("");importInfo("Select a file or try the fictional example.");ip.showModal()}
+function openImport(){if(!walletAccount){go("accounts");$("add-account").click();return}accountOptions($("import-account"),walletAccount);importRun++;importMode=state.mode;importBusy=false;lockImportInputs(false);resetImportPreview();$("import-ledger").textContent=state.mode==="demo"?"Demo ledger: keep examples fictional":"My ledger";$("import-account").value=walletAccount;$("import-year").value=new Date().getFullYear();$("import-positive").value="";$("import-file").value="";$("import-password").value="";$("import-password-label").hidden=true;$("import-paste").value="";$("import-balance").checked=true;$("import-read").disabled=false;$("import-sample").disabled=false;importError("");importInfo("Select a file or try the fictional example.");ip.showModal()}
 for(const btn of document.querySelectorAll("[data-import]"))btn.onclick=openImport;
 $("import-close").onclick=()=>ip.close();
 ip.addEventListener("close",()=>{importRun++;importBusy=false;lockImportInputs(false);resetImportPreview();$("import-file").value="";$("import-password").value="";$("import-paste").value="";importInfo("");importError("");importMode=null});
@@ -158,13 +323,14 @@ $("import-sample").onclick=()=>{if(importBusy)return;const y=$("import-year").va
 async function pdfExtract(file,password,opts,progress){const pdfjs=await import("./vendor/pdf.min.mjs");pdfjs.GlobalWorkerOptions.workerSrc=new URL("./vendor/pdf.worker.min.mjs",location.href).href;
 let task=pdfjs.getDocument({data:new Uint8Array(await file.arrayBuffer()),password:password||undefined,disableFontFace:true,isEvalSupported:false,useWasm:false,useWorkerFetch:false,verbosity:0});let doc;try{doc=await task.promise;if(doc.numPages>120)throw Error("This PDF has more than 120 pages. Split it into smaller statements.");const lines=[];for(let n=1;n<=doc.numPages;n++){progress("Reading PDF page "+n+" of "+doc.numPages+"…");let page=await doc.getPage(n),tc=await page.getTextContent();lines.push(...PocketImport.textLines(tc.items,n));page.cleanup()}if(!lines.length)throw Error("No selectable text found in this PDF. Scanned/image statements need OCR or a text/CSV export.");return PocketImport.parseStatementLines(lines,opts)}finally{try{await task.destroy()}catch{}}}
 function parseText(raw,opts){const first=raw.trim().split(/\r?\n/).slice(0,6).join(" ");let seemsCSV=/\b(?:date|tarikh)\b/i.test(first)&&/[,;\t]/.test(first);if(seemsCSV){try{return PocketImport.parseCSV(raw,opts)}catch(e){if(/date[,;\t]/i.test(first))throw e}}return PocketImport.parseStatementLines(raw.split(/\r?\n/),opts)}
-function rowValid(r){return valid({id:"preview",description:r.description.trim(),date:r.date,cents:r.cents,type:r.type,account:r.account,category:r.category})}
+function importAccounts(r){return r.archivedAccount?[...activeNames(),r.archivedAccount]:activeNames()}
+function rowValid(r){return validRecord({id:"preview",description:r.description.trim(),date:r.date,cents:r.cents,type:r.type,account:r.account,category:r.category},importAccounts(r))}
 function prevMatches(i){return [...list(),...importRows.slice(0,i)]}
 function duplicateAt(i){return rowValid(importRows[i])?PocketImport.duplicates(importRows[i],prevMatches(i)):""}
 function initializeRows(rows){importRows=rows;for(let i=0;i<rows.length;i++){if(!rowValid(rows[i])||duplicateAt(i))rows[i].selected=false}renderImportRows();$("import-review").hidden=false;$("import-confirm").checked=false;updateImportSummary()}
 function inputCell(tr,r,field,config){const td=mk("td"),el=mk(config.tag||"input");if(config.options){if(config.blank){let o=mk("option",config.blank);o.value="";el.append(o)}fillOptions(el,config.options);el.value=r[field]}else{el.type=config.type||"text";if(field==="cents"){el.value=r.cents?(r.cents/100).toFixed(2):"";el.step=".01";el.min=".01";el.max="999999999.99";el.inputMode="decimal"}else{el.value=r[field];if(field==="description"){el.maxLength=100;el.className="desc"}}}el.setAttribute("aria-label",config.label+" row "+(importRows.indexOf(r)+1));el.addEventListener("change",()=>{r[field]=field==="cents"?Math.round(Number(el.value)*100):el.value;if(field==="type"&&r.type){r.category=PocketImport.categoryValue(r.description,r.type);const select=tr.querySelector("select[aria-label^=\"Category row\"]");if(select)select.value=r.category}$("import-confirm").checked=false;refreshImportStatuses();updateImportSummary()});td.append(el);tr.append(td)}
 function renderImportRows(){const body=$("import-rows");body.replaceChildren();importRows.forEach((r,index)=>{const tr=mk("tr"),td=mk("td"),check=mk("input");check.type="checkbox";check.checked=!!r.selected;check.setAttribute("aria-label","Include row "+(index+1));check.onchange=()=>{r.selected=check.checked;$("import-confirm").checked=false;updateImportSummary()};td.append(check);tr.append(td);
-inputCell(tr,r,"date",{type:"date",label:"Date"});inputCell(tr,r,"description",{label:"Description"});inputCell(tr,r,"cents",{type:"number",label:"Amount"});inputCell(tr,r,"type",{tag:"select",options:TYPES,blank:"Choose",label:"Type"});inputCell(tr,r,"category",{tag:"select",options:CATEGORIES,blank:"Choose",label:"Category"});inputCell(tr,r,"account",{tag:"select",options:ACCOUNTS,blank:"Choose",label:"Account"});
+inputCell(tr,r,"date",{type:"date",label:"Date"});inputCell(tr,r,"description",{label:"Description"});inputCell(tr,r,"cents",{type:"number",label:"Amount"});inputCell(tr,r,"type",{tag:"select",options:TYPES,blank:"Choose",label:"Type"});inputCell(tr,r,"category",{tag:"select",options:CATEGORIES,blank:"Choose",label:"Category"});inputCell(tr,r,"account",{tag:"select",options:importAccounts(r),blank:"Choose",label:"Account"});
 const dup=duplicateAt(index);if(dup)tr.classList.add("duplicate");let status=[!rowValid(r)?"Incomplete or invalid":"",dup?dup+" (potential duplicate)":"",r.warning,r.source].filter(Boolean).join(" · ");tr.append(mk("td",status||"Ready","imp-status"+(!rowValid(r)||dup||r.warning?" warn":"")));body.append(tr)})}
 function refreshImportStatuses(){for(const [index,tr] of Array.from($("import-rows").children).entries()){const r=importRows[index],dup=duplicateAt(index),status=tr.querySelector(".imp-status");tr.classList.toggle("duplicate",!!dup);status.classList.toggle("warn",!rowValid(r)||!!dup||!!r.warning);status.textContent=[!rowValid(r)?"Incomplete or invalid":"",dup?dup+" (potential duplicate)":"",r.warning,r.source].filter(Boolean).join(" · ")||"Ready"}}
 function updateImportSummary(){const selected=importRows.filter(r=>r.selected),good=selected.filter(rowValid),bad=selected.length-good.length,dupes=importRows.filter((_,i)=>duplicateAt(i)).length,t=totals(good);$("import-summary").replaceChildren(...[importRows.length+" detected",selected.length+" selected",dupes+" potential duplicate(s)",bad+" invalid selected","Income "+money(t.income),"Net spending "+money(t.spend),t.transfers+" transfers"].map(s=>mk("span",s)));$("import-save").disabled=importBusy||!selected.length||bad>0||!$("import-confirm").checked||state.mode!==importMode}

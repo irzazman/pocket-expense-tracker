@@ -32,9 +32,14 @@ let type=typeValue(get("type")),debit=amountValue(get("debit")),credit=amountVal
 if(debit?.cents&&credit?.cents){warning="Both debit and credit have values; check amount";}
 else if(debit?.cents){cents=debit.cents;dir="Expense"}else if(credit?.cents){cents=credit.cents;dir="Income"}else if(amt?.cents){cents=amt.cents;dir=amt.direction||"";if(!type&&opts.positive==="Expense"&&!/(?:CR|DR|DB|CREDIT|DEBIT)\s*$/i.test(get("amount"))){dir=dir==="Expense"?"Income":"Expense"}else if(!dir&&!type&&opts.positive==="Income")dir="Income"}
 if(type&&dir&&((type==="Income"||type==="Refund")&&dir==="Expense"||type==="Expense"&&dir==="Income"))warning="Type conflicts with debit/credit or sign";type=type||dir;
-const account=opts.allowedAccounts?.includes(get("account").trim())?get("account").trim():opts.account;const cat=opts.allowedCategories?.includes(get("category").trim())?get("category").trim():"";
+const named=get("account").trim();
+const archived=!!named&&opts.archivedAccounts?.includes(named);
+const account=!named?opts.account:archived||opts.allowedAccounts?.includes(named)?named:"";
+if(named&&!account)warning=[warning,"Unknown account: "+named+". Choose an account to include this row."].filter(Boolean).join(" / ");
+if(archived)warning=[warning,"Archived account: "+named+". Check before including."].filter(Boolean).join(" / ");
+const cat=opts.allowedCategories?.includes(get("category").trim())?get("category").trim():"";
 if(!date)warning=[warning,"Unrecognized date"].filter(Boolean).join(" · ");if(!rawDesc)rawDesc="";
-result.push(makeRow({date,description:rawDesc,cents,type,account,category:cat,source:"CSV row "+(i+1),warning}))}return {rows:limit(result),unmatched}}
+const row=makeRow({date,description:rawDesc,cents,type,account,category:cat,source:"CSV row "+(i+1),warning});if(archived)row.archivedAccount=named;result.push(row)}return {rows:limit(result),unmatched}}
 const DATE_PREFIX=/^\s*((?:\d{4}[-/.]\d{1,2}[-/.]\d{1,2}|\d{1,2}[-/.]\d{1,2}(?:[-/.](?:\d{4}|\d{2}))?|\d{1,2}[\s/-]*[A-Za-z]{3,9}(?:[\s/-]*(?:\d{4}|\d{2}))?))(?=\s|$)\s*/;
 const MONEY_RX=/(?<![\w.,])(?:\(?\s*(?:RM\s*|MYR\s*)?[+-]?\s*(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}\s*(?:[+-]|CR\b|DR\b|DB\b)?\s*\)?)(?![\w.,])/gi;
 function moneyMatches(s){let result=[];for(const m of s.matchAll(MONEY_RX)){let a=amountValue(m[0]);if(a)result.push({...a,start:m.index,end:m.index+m[0].length,raw:m[0]})}return result}
